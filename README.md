@@ -1,61 +1,44 @@
-# Olá, sou Jonathan Costa! 👋
+# Olá, eu sou Jonathan Martins Costa
 
-Sou graduado em **Análise e Desenvolvimento de Sistemas**, com mais de **10 anos de experiência** no desenvolvimento web.
-Atualmente, trabalho na **[Nitro E-com](https://www.nitroecom.com.br/)**, onde atuo no desenvolvimento e otimização de soluções completas para comércio eletrônico.
+Sou desenvolvedor web, graduado em Análise e Desenvolvimento de Sistemas e atuando desde 2013. Meu foco é e-commerce e integrações: conecto aplicação, operação e infraestrutura para a loja funcionar de ponta a ponta — catálogo, pedidos, pagamentos, logística, banco de dados e servidor.
 
-## 🔧 Tecnologias e Ferramentas
-- **Linguagens**: PHP, JavaScript, HTML, CSS, SQL
-- **Plataformas**: Magento, WordPress, Laravel
-- **Banco de Dados**: MySQL, Modelagem de Banco de Dados
-- **Servidores**: Apache, Nginx, Linux
-- **Ferramentas**: Git, Docker, Composer
-- **Integração de Sistemas**: ERP, Automação de Processos
-- **Frameworks/Bibliotecas**: jQuery, Bootstrap
-- **Segurança**: LGPD, Firewall Linux, Segurança da Informação
-- **Ferramentas Gráficas**: GrapesJS
-- **Outros**: Google Charts, Gráficos de Gantt, Service Workers
+Minha trajetória passa por sites e e-commerce na NoxVox (2013–2019), liderança técnica e arquitetura na Total Metrica (2021) e desenvolvimento, arquitetura, infraestrutura e segurança na Nitro E-com (2019–2021 e 2022–2026).
 
-## 🛠️ Experiências e Metodologias
-- **Criação de E-commerces personalizados** com integração ERP e automação de processos.
-- **Desenvolvimento de dashboards interativos** utilizando gráficos avançados para visualização de dados.
-- **Otimização de performance web** para maior velocidade e eficiência.
-- **Gerenciamento de projetos ágeis** com metodologias como **Kanban**.
-- **Criação de Service Workers** para funcionalidades avançadas em PWAs.
+**Portfólio:** [jonathancosta.github.io](https://jonathancosta.github.io)
 
-## 📚 Formação e Cursos
-Além da graduação, busco sempre aprimorar meus conhecimentos com cursos especializados. Alguns dos meus principais cursos incluem:
-- **Desenvolvimento Web**: PHP, HTML, CSS, JavaScript
-- **Plataformas**: Magento, WordPress, Laravel
-- **Banco de Dados**: MySQL, Modelagem e otimização de consultas SQL
-- **Servidores**: Apache, Nginx, Administração de servidores Linux
-- **Integração de Sistemas**: ERP, Automação de processos
-- **Ferramentas de Desenvolvimento**: Git, Composer, Docker
-- **Frameworks e Bibliotecas**: jQuery, Bootstrap
-- **Performance Web**: Otimização de sites e lojas virtuais
-- **Segurança**: Introdução à Segurança da Informação, LGPD, Firewall Linux com IPTables
-- **Desenvolvimento de Temas e Templates**: Criação de temas para WordPress, GitHub Pages, Jekyll
-- **Gerenciamento de Dependências**: Composer para PHP
-- **Monitoramento de Servidores**: Monitoramento de servidores Linux
-- **Ferramentas de Análise**: Google Analytics
-- **Metodologias de Trabalho**: Governança de TI, Feedback Eficiente
+## O que eu faço
 
-## 🚀 Projetos e Contribuições
-Tenho ampla experiência em desenvolvimento de projetos de alta complexidade, especialmente no setor de **e-commerce**. Adoro desafios que envolvem **integrações com sistemas de terceiros** e otimização de fluxos de trabalho.
+- **E-commerce:** Magento/OpenMage, WooCommerce/WordPress e sistemas PHP sob medida.
+- **Integrações:** ERP, marketplaces (Mercado Livre, Shopee, Amazon FBA), pagamentos (Pix, cartão, tokenização, 3DS) e logística/frete, com REST, webhooks, filas e workers (RabbitMQ, Redis, Cron).
+- **Banco de dados:** MySQL, modelagem, índices e diagnóstico de performance.
+- **Infraestrutura:** Linux/AWS, Nginx, Apache, PHP-FPM e Docker.
+- **Segurança operacional:** Cloudflare (WAF, rate limiting, Turnstile), logs e gestão de segredos.
 
-Alguns dos meus principais projetos incluem:
-- **Editor de Templates com GrapesJS:** Ferramenta para seleção e configuração de blocos dinâmicos em páginas web.
-- **Sistema de Visualização de Crons:** Gráficos interativos para monitoramento de agendamentos.
-- **Implementação de Service Workers:** Cache inteligente, notificações push e experiência aprimorada em dispositivos móveis.
+## Cases selecionados
 
-## 📊 Estatísticas
-![Jonathan's GitHub Stats](https://camo.githubusercontent.com/86160256eaaa47b684cf17b82ed3acd3da952d2ca557116b72abd6365d12143e/68747470733a2f2f77616b6174696d652e636f6d2f73686172652f404a6f6e617468616e4d617274696e732f62626335313037662d363264632d343332662d613561622d6265316432643830363464392e737667)
+- [Integração entre e-commerce e ERP](https://jonathancosta.github.io/projetos/integracao-ecommerce-erp/) — fluxos de produtos, pedidos, estoque, clientes e preços entre loja e ERP, com consistência e rastreabilidade.
+- [Plataforma SaaS de e-commerce](https://jonathancosta.github.io/projetos/plataforma-saas-ecommerce/) — SaaS multi-tenant com isolamento por loja, filas, cache e busca.
+- [Integração de pagamentos](https://jonathancosta.github.io/projetos/integracao-pagamentos/) — checkout com Pix e cartão, tokenização, confirmação e 3DS.
 
-![Jonathan's GitHub Stats](https://wakatime.com/share/@JonathanMartins/7de98b9d-2bbf-45c5-9e89-cb6a5a108148.svg)
+## Projetos autorais
 
-## 🌟 Sobre Mim
-- Sou apaixonado por **tecnologia** e desafios que exigem soluções criativas.
-- Gosto de trabalhar com **projetos escaláveis** e que impactem positivamente os usuários.
-- Sempre busco alinhar **tecnologia**, **design funcional** e **experiência do usuário**.
+Mantenho projetos autorais como uma progressão deliberada de aprendizado: PWAs local-first/offline-first em Vue, React e TypeScript, com IndexedDB, backup local, privacidade e baixa fricção. Cada projeto testa um aprendizado novo ou melhora o anterior, com fluxo de agentes de IA sustentado por testes e segurança.
 
-🔗 **GitHub:** [JonathanCosta](https://github.com/JonathanCosta)
+- [dimdim](https://github.com/JonathanCosta/friccao-zero-financas) — finanças pessoais com registro rápido e sincronização multi-device usando uma planilha como backend.
+- [mercadinho](https://github.com/JonathanCosta/lista-compras) — lista de compras offline em Vue 3, com IndexedDB e testes E2E.
+- [Controle de Validade](https://github.com/JonathanCosta/controle-validade) — produtos e vencimentos com leitura de código de barras, em uso real em ambiente de trabalho, em TypeScript sem framework.
+- [desborocoxando](https://github.com/JonathanCosta/desborocoxando) — hábitos diários em React e TypeScript, com validação em runtime e testes.
 
+Lista completa de projetos e cases: [jonathancosta.github.io/projetos](https://jonathancosta.github.io/projetos/)
+
+## Como eu trabalho
+
+- Entendo o cenário e as dependências antes de implementar.
+- Testes e documentação fazem parte do entregável, não são enfeite.
+- Sou transparente sobre os limites do que cada case demonstra. Tecnologias são meio, não discurso.
+
+## Formação e contato
+
+Graduação em Análise e Desenvolvimento de Sistemas (2015–2017).
+
+Para conhecer meu trabalho e falar comigo: [jonathancosta.github.io](https://jonathancosta.github.io)
